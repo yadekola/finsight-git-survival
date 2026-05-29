@@ -1,0 +1,14 @@
+#MISSION 1
+# WHich files are currently tracked by Git?
+
+Currently now Git is tracking these four folder.
+ backend/
+ devops/
+ frontend/
+ monitoring/
+
+
+#MISSION 2
+# why is this commit important?
+
+Commit 
